@@ -1,0 +1,40 @@
+# toB Requirements Discovery Module
+# Custom BMAD Module for Business Requirements Analysis
+
+name: toB Requirements Discovery
+code: tob
+version: 1.0.0
+description: Analyze loose requirements to generate TO-BE business flows and hearing points for toB products
+author: Yuukitakeuchi
+license: MIT
+
+# Module type
+type: standalone
+
+# Agents provided by this module
+agents:
+  - name: domain-expert
+    path: agents/domain-expert.md
+    description: Business flow analysis expert for toB products
+
+# Workflows provided by this module
+workflows:
+  - name: requirements-discovery
+    path: workflows/requirements-discovery/workflow.md
+    description: Generate TO-BE flows and hearing points from loose requirements
+    phase: analysis
+
+# Dependencies (none for now)
+dependencies: []
+
+# Installation notes
+installation_notes: |
+  This module provides:
+  - /requirements-discovery workflow for toB product requirement analysis
+  - Domain Expert agent for business flow structuring
+
+  Usage:
+  1. Prepare requirement documents (e.g., meeting notes, RFP)
+  2. Run: /requirements-discovery or *requirements-discovery
+  3. Provide document path when prompted
+  4. Get TO-BE business flow (Mermaid) and hearing points
